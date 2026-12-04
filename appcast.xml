@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.362</title>
+            <pubDate>Sat, 05 Dec 2026 04:18:06 +0700</pubDate>
+            <sparkle:version>3362</sparkle:version>
+            <sparkle:shortVersionString>0.3.362</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.362 · 内部测试</h3><ul><li>底部快捷条加高（T452）。</li><li>空间清理「选择文件夹」改成访达那样的多栏，不再用「上一层」按钮（T453）。</li><li>空间清理「待删除文件夹」页：右边各栏的文件夹、文件前面也有选择框，勾了就只删勾上的；照旧先确认、再认证（T454）。</li><li>窗口不在前台时，选中的那一格也保持橘黄反白（T455）。</li><li>空间清理总览列出移动硬盘、备份盘和 iCloud 云盘（T456）。</li><li>搜索页分栏拖到哪停在哪，不弹跳（T457）。</li><li>搜索页「搜索、停止、一键删除、分栏｜表格、强力清空废纸篓、详情」这一排永远一行、按钮全部显示，拉宽拉窄排法不变；屏幕比最小窗口还窄时这一排可以横向滑动（T458）。</li><li>待删除页右边勾的东西，如果是替身、或里面包着单上另一条，不给勾，也不会经替身删到单子外面去。</li><li>勾了以后被换成别的东西的，删之前按最里面的单上文件夹核对真实位置，对不上就不删；彻底删除先挪进暂存区再核对身份，被换的放回原处。</li><li>各栏宽度不再低于最窄；特大字档最小窗口不超过屏幕可用宽度。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.362/VBToolbox-0.3.362-universal-internal.dmg" sparkle:edSignature="7LeEZUczdy6sZEtu7Rnxy3iSgLpvb6GKOv7b2OFc3nFOi8dY3lFMH1W/d4wyfNbMHX0SshsOSn/sF4piZNUsCw==" length="19259788" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.361</title>
             <pubDate>Fri, 04 Dec 2026 16:19:38 +0700</pubDate>
             <sparkle:version>3361</sparkle:version>
