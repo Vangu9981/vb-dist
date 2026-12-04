@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.361</title>
+            <pubDate>Fri, 04 Dec 2026 16:19:38 +0700</pubDate>
+            <sparkle:version>3361</sparkle:version>
+            <sparkle:shortVersionString>0.3.361</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.361 · 内部测试</h3><ul><li>双备份：源文件夹改名后，实时镜像接着写原来的子目录，不再另开一份把整个源重抄一遍。</li><li>双备份：源里一个文件换成同名文件夹后，刚备好的新文件夹不再被挪进「待删除」。</li><li>双备份：源盘区分大小写、目标盘不区分时，只差大小写的两个文件不再互相覆盖还报成功；只备一个，另一个写明没备上的原因。</li><li>空间清理：废纸篓本身是个替身时，「强力清空」一样不删，不会清到替身指向的别处。</li><li>空间清理：搜索还没结束就点「一键删除」，只删确认框里列出的那一批，之后新搜出的不跟着删。</li><li>空间清理：暂时没权限读的搜索结果不再被当成「已经删掉」从列表里拿掉。</li><li>双备份：源是替身、源里有一个失效的替身时，整个源被当成「读不了」一个文件都没备，顶上还显示绿色「备份成功」。现在照样全备；真有源没备上时顶上是红字，写明哪个源、为什么。</li><li>双备份：源里点开头的文件和文件夹（.github、.gitignore、.claude 设置等）以前全部漏备，现在照样备份、镜像、算进大小。照核心规则，能重新生成的（.build、node_modules、DerivedData）和代码副本（.git、.claude/worktrees）仍不备。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.361/VBToolbox-0.3.361-universal-internal.dmg" sparkle:edSignature="4Wcmgd9NbsN0vnx+fmEmcHcehiCLsDCt+11K4qi3z3RiYuYJu7coL46k5/cO68lIfQkQTOGwdRCCrgKSQtUjAg==" length="19226615" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.360</title>
             <pubDate>Tue, 01 Dec 2026 21:49:17 +0700</pubDate>
             <sparkle:version>3360</sparkle:version>
