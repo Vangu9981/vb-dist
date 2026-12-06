@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.363</title>
+            <pubDate>Sun, 06 Dec 2026 10:20:30 +0700</pubDate>
+            <sparkle:version>3363</sparkle:version>
+            <sparkle:shortVersionString>0.3.363</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.363 · 内部测试</h3>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.363/VBToolbox-0.3.363-universal-internal.dmg" sparkle:edSignature="5z17HC7AnKi8qCvfGleLEr/1zosJAHKX7+uXk4b4Pvjnmhn2ZLaHqCakYgChY1JzaZztIMxADwSuT9/bJnSXDw==" length="19356640" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.362</title>
             <pubDate>Sat, 05 Dec 2026 04:18:06 +0700</pubDate>
             <sparkle:version>3362</sparkle:version>
