@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.366</title>
+            <pubDate>Mon, 07 Dec 2026 17:52:52 +0700</pubDate>
+            <sparkle:version>3366</sparkle:version>
+            <sparkle:shortVersionString>0.3.366</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.366 · 内部测试</h3><ul><li>局域网「发现与连接」「已连接的盘」页收起再打开右侧详情栏，左边设备栏不再被挤窄（T464）。</li><li>字号调大时，侧栏「重启软件」「权限导航」「设置…」跟着变大（T465）。</li><li>停在空间清理搜索页切换深浅色，中间的列表跟着变（T466）。</li><li>「测试定时任务」：同一秒里点之前的旧记录不算这次的；两个目标里失败的那一头不被盖住（T463 补审）。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.366/VBToolbox-0.3.366-universal-internal.dmg" sparkle:edSignature="GuKI13nM5RqO5AzbvcQ/dvOY7l8Nih86ImWUYG0uh5yk+WpO9t8o8hUBfW3akrym36rrT+rCoeTQk9PZPoVXDg==" length="19360837" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.365</title>
             <pubDate>Mon, 07 Dec 2026 15:40:22 +0700</pubDate>
             <sparkle:version>3365</sparkle:version>
