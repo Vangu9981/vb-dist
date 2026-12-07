@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.367</title>
+            <pubDate>Tue, 08 Dec 2026 05:11:58 +0700</pubDate>
+            <sparkle:version>3367</sparkle:version>
+            <sparkle:shortVersionString>0.3.367</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.367 · 内部测试</h3><ul><li>局域网两页的左栏最宽 300、详情栏最宽 420 的限制补回来（0.3.366 换分栏组件时丢了）。</li><li>拖一条分隔线时，不再把另一栏临时收窄后的宽度记成常用宽度。</li><li>「测试定时任务」：运行号撞上同一秒的旧记录时照样认得出；两个备份目标要两头都写完才报通过。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.367/VBToolbox-0.3.367-universal-internal.dmg" sparkle:edSignature="eja0DuDOZqrVf0UleL4TGUKVdgdtz96V8uTgvrX4fQjRnmxB6TJKHIarbsSxX/PnRGN/rqsrDLNjO0AI1fZcAg==" length="19369528" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.366</title>
             <pubDate>Mon, 07 Dec 2026 17:52:52 +0700</pubDate>
             <sparkle:version>3366</sparkle:version>
