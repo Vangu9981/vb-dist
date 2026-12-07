@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.365</title>
+            <pubDate>Mon, 07 Dec 2026 15:40:22 +0700</pubDate>
+            <sparkle:version>3365</sparkle:version>
+            <sparkle:shortVersionString>0.3.365</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.365 · 内部测试</h3><ul><li>「测试定时任务」不再在任务其实跑完了的时候偶尔写「没有跑起来」（0.3.364 全测发现，T463）。</li><li>省电：局域网其他电脑来列共享文件夹时，每次回答的计算量减少（单个文件约 36%，列 300 项文件夹约 15%～28%），回给对方的内容不变（T459）。</li><li>GPT 本周额度用完，这一家没审；额度恢复后补审。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.365/VBToolbox-0.3.365-universal-internal.dmg" sparkle:edSignature="FdAgem/0jDV4Sz2qARDNCrE3zGraxQ+cZtIcMS1ogYoGHD6CJro1E5+JVvo8o7tkClLVWCWJWqBbIMMo6k+TCw==" length="19372601" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.364</title>
             <pubDate>Mon, 07 Dec 2026 13:22:56 +0700</pubDate>
             <sparkle:version>3364</sparkle:version>
