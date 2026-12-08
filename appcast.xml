@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.370</title>
+            <pubDate>Tue, 08 Dec 2026 12:08:20 +0700</pubDate>
+            <sparkle:version>3370</sparkle:version>
+            <sparkle:shortVersionString>0.3.370</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.370 · 内部测试</h3><ul><li>「选择文件夹」页点开几层以后，搜完或删完再回来，打开的几栏和选中的项还在，不再退回最上一层；删掉了的东西照样从列表里消失。</li><li>特大字号时，「待删除文件夹」页左边单子里的名字和大小也跟着变大。</li><li>「上次搜好：…」放不下被截时，鼠标停上去能看到整句。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.370/VBToolbox-0.3.370-universal-internal.dmg" sparkle:edSignature="kTQfwv9nii+70ECEmP2rkZfJQhEHVPBBqrapLz3ZPL8GSifiDd+DHy3/hir+YBDNDtugSZJ2p71ADyi8On7FAw==" length="19433714" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.369</title>
             <pubDate>Tue, 08 Dec 2026 10:59:50 +0700</pubDate>
             <sparkle:version>3369</sparkle:version>
