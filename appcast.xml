@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.368</title>
+            <pubDate>Tue, 08 Dec 2026 09:10:28 +0700</pubDate>
+            <sparkle:version>3368</sparkle:version>
+            <sparkle:shortVersionString>0.3.368</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.368 · 内部测试</h3><ul><li>「待删除文件夹」页顶上加上「搜索」页那一排按钮：搜索、停止、一键删除、几点搜好、强力清空废纸篓，后面是这一页的「移除文件夹」「删除」「彻底删除」，最右边是详情开关。一键删除和搜索页删同一批、弹同一个确认框，再按指纹或输开机密码。窗口太窄时这一排横向滑动，按钮不截字。</li><li>「待删除文件夹」页一打开就选中单上第一项，右边马上列出里面有什么、多大，不再停在「在左边选一项」。</li><li>单上已经不在了的文件夹（挪走、改名、移动硬盘没接上）写「找不到了」并说明怎么处理，不再显示成空白文件图标、空的、0 KB。</li><li>左边每项的大小排到最前面先算，不再被「选择文件夹」页排着的文件夹压在后面一直显示「…」；删完或搜完清空重算时也会重新排上。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.368/VBToolbox-0.3.368-universal-internal.dmg" sparkle:edSignature="274R96RGyu18Y9yzwLXtDEw0m22w9OoGENj5XMSlKZOcW7qqrDaefJBwbqABYy1FLp7Ar0KfRRfyMZYMnZ+SAw==" length="19432809" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.367</title>
             <pubDate>Tue, 08 Dec 2026 05:11:58 +0700</pubDate>
             <sparkle:version>3367</sparkle:version>
