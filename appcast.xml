@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.371</title>
+            <pubDate>Tue, 08 Dec 2026 13:13:11 +0700</pubDate>
+            <sparkle:version>3371</sparkle:version>
+            <sparkle:shortVersionString>0.3.371</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.371 · 内部测试</h3><ul><li>空间清理里，鼠标停在当前页的文字上，不再弹出藏在后面那一页的提示（原来停在「上次搜好」上会弹出「选择文件夹」页的路径）。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.371/VBToolbox-0.3.371-universal-internal.dmg" sparkle:edSignature="GlG4uZ+IKGgTuz4AQkrSc4ZN5VTDdRkD175OK8BhWp2+U8dGILQMnLDnyB+Qs/KBR3n8huG4Ja+4pmo4bGlsDg==" length="19450348" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.370</title>
             <pubDate>Tue, 08 Dec 2026 12:08:20 +0700</pubDate>
             <sparkle:version>3370</sparkle:version>
