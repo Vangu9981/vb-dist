@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.369</title>
+            <pubDate>Tue, 08 Dec 2026 10:59:50 +0700</pubDate>
+            <sparkle:version>3369</sparkle:version>
+            <sparkle:shortVersionString>0.3.369</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.369 · 内部测试</h3><ul><li>「待删除文件夹」页顶上的标题「这台电脑上要删的」重新显示出来（0.3.368 里它被挤到看不见）。</li><li>开过「选择文件夹」页以后，搜完或删完，左边的大小不再长时间停在「…」：看不见的页等切回去再数，不插到前面。</li><li>「找不到了」那一行被选中时，字换成看得清的颜色。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.369/VBToolbox-0.3.369-universal-internal.dmg" sparkle:edSignature="lQOXPC0AsLYhSwcrMmxqllwzaPa4kX9toBxDNmns8NhcwlnTPAU/R/CVY3aZmHDTMMMMXehBYwXliHaNoJtFAg==" length="19443857" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.368</title>
             <pubDate>Tue, 08 Dec 2026 09:10:28 +0700</pubDate>
             <sparkle:version>3368</sparkle:version>
