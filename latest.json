@@ -1,8 +1,8 @@
 {
-  "version": "0.3.376",
-  "build": "3376",
-  "url": "https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.376/VBToolbox-0.3.376-universal-internal.dmg",
-  "sha256": "c77184a18abb4267110c00cc602f3dfba3e50d40713fb05eebb6e0c2675eaf3f",
+  "version": "0.3.378",
+  "build": "3378",
+  "url": "https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.378/VBToolbox-0.3.378-universal-internal.dmg",
+  "sha256": "fb26e75c8e237a6c238002c5150710123e16f71a79b1a0d02842703220981906",
   "pubDate": "2026-12-09",
   "channel": "internal"
 }
