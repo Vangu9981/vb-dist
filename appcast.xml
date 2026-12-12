@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.382</title>
+            <pubDate>Sat, 12 Dec 2026 08:59:36 +0700</pubDate>
+            <sparkle:version>3382</sparkle:version>
+            <sparkle:shortVersionString>0.3.382</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.382 · 内部测试</h3><ul><li>「待删除文件夹」页改成访达那样的多栏，一打开就列出里面有什么、多大；去掉「搜索」「停止」。</li><li>这一页的「一键清空」真的清这一页列着的文件夹、文件和废纸篓，不用先搜索、不用勾；清完马上变空。</li><li>「一键删除」「强力清空废纸篓」按完指纹马上开始删、马上出进度条。</li><li>「总览」的「剩余空间」跟访达一样，另写一栏「此刻空着」。</li><li>废纸篓、待删除文件夹里上了锁的文件、没有写权限的文件夹也删得掉；没删掉的写明是哪一样、为什么。</li><li>局域网共享盘存图更稳，共享的系统登记没了能很快自动修好。</li><li>退出重开后，主窗口还是上次的大小和位置。</li><li>数文件夹大小不再长时间占满 CPU，小文件夹马上写出大小。</li><li>仪表盘不再把旧事件当成刚发生的重写；「拒绝」「移除这条」点了先问一句。</li><li>特大字号下「勾选」「主题」等几处不再被切掉。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.382/VBToolbox-0.3.382-universal-internal.dmg" sparkle:edSignature="uNVIlI8ETFwnX1GHtXifqzOTwgjJr9phDpw2tpZnRM8LQsvdnwFuS2D0bvQrm8fNNzMQanWBIbkipGdlEhQZBg==" length="19583982" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.378</title>
             <pubDate>Wed, 09 Dec 2026 09:58:04 +0700</pubDate>
             <sparkle:version>3378</sparkle:version>
