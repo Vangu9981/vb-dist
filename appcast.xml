@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.384</title>
+            <pubDate>Sun, 13 Dec 2026 05:42:04 +0700</pubDate>
+            <sparkle:version>3384</sparkle:version>
+            <sparkle:shortVersionString>0.3.384</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.384 · 内部测试</h3><ul><li>空间清理多认几类垃圾：散在各处的编译缓存、「测试每日临时文件夹」里 24 小时没动的、个人文件夹最外层散落的测试输出；「AI工作目录临时待删除」「X待删除」这类名字也认。正在用的、代码仓库里的、源码一样不碰。</li><li>通用设置加「空间清理」一组：「一键删除」按钮；自动清理多久一次、几点自己定，到点自动搜、自动删（含废纸篓），电脑关着、睡着就醒来补做。</li><li>文件夹大小数一遍就一直摆着：点开只列名字，不再重数；里面多了少了自己加减，删空马上变 0，重开软件数字还在。</li><li>待删除文件夹、选择文件夹两页：排序各栏共用一个，换文件夹、退回来都不丢。</li><li>特大字号、窗口最窄时，待删除文件夹页的名字和大小不再被切；新开的一栏自动滑到眼前。</li><li>对方电脑有两个地址（有线、无线）时，共享改成「公开只读」这边也会自动换过来。</li><li>打开软件后，双备份数大小不再占几 GB 内存。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.384/VBToolbox-0.3.384-universal-internal.dmg" sparkle:edSignature="1947wKNpVTYJHZiPx2fYvi0SY2a3ewPKGEAEtlI8HY27HN8+M/tKJFeFvyTAiftK+Jas1tA681y+4s8SVf0AAQ==" length="19696643" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.383</title>
             <pubDate>Sat, 12 Dec 2026 16:00:11 +0700</pubDate>
             <sparkle:version>3383</sparkle:version>
