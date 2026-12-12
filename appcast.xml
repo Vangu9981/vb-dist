@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.383</title>
+            <pubDate>Sat, 12 Dec 2026 16:00:11 +0700</pubDate>
+            <sparkle:version>3383</sparkle:version>
+            <sparkle:shortVersionString>0.3.383</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.383 · 内部测试</h3><ul><li>别的电脑设成「公开只读」的共享盘，现在在系统里也是只读盘：选文件夹窗口里「新建文件夹」直接是灰的，不再点了才报「没有权限」、把正在用的软件卡死。对方电脑还是旧版本也管用。</li><li>对方把共享改成「公开读写」或「公开只读」后，这边约两分钟内自动换过来，不用断开重连；有程序正在用这块盘时不动它，过 10 分钟再试。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.383/VBToolbox-0.3.383-universal-internal.dmg" sparkle:edSignature="fv+R/uiRm4e9iKannfR36/hfxTYOpormX3AwOZ5Sgpza+9AEaJBiS8Nt3GbbMGPPTGbqtHXjHtKfoqMxwlwAAw==" length="19712919" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.382</title>
             <pubDate>Sat, 12 Dec 2026 08:59:36 +0700</pubDate>
             <sparkle:version>3382</sparkle:version>
