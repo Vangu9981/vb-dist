@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.385</title>
+            <pubDate>Mon, 14 Dec 2026 17:52:32 +0800</pubDate>
+            <sparkle:version>3385</sparkle:version>
+            <sparkle:shortVersionString>0.3.385</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.385 · 内部测试</h3><ul><li>双备份备份完就删掉自己拍的系统快照，删掉的文件能及时腾出空间；上次中途被关掉留下的，一打开软件就收拾。时间机器自己的快照不碰。别的盘上同一秒的也不碰。</li><li>备份盘没接上、每日自动备份没开启时，不再拍系统快照。</li><li>备份到一半系统把快照清掉时，剩下的文件改从原来的位置读，不再漏掉；真有文件没备上，顶上写橙色提醒和个数，不再显示绿色「备份成功」。</li><li>定时备份漏了一次会自动补跑；连着两天以上没有记录就红条提醒。刚改时间、刚打开开关、源文件夹停用过的不算漏。</li><li>设置窗口里看不到「空间清理」一组（一键删除、自动清理时间），现在从哪里打开设置都有，主窗口关着也能用。</li><li>「测试每日临时文件夹」里整套软件工程、仓库副本、成堆的源码、直接散在最外层的源码不再列进一键删除；待删除文件夹里有程序正在用的这次不删，并写明原因，移动硬盘和网络盘上的也一样。</li><li>待删除文件夹页开两栏、三栏时，大小列不再被切；换字号、拉窄窗口后，最右一栏自动整栏露出来。「选择文件夹」页也一样。</li><li>源或目标找不到时，双备份仪表盘不再打绿勾。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.385/VBToolbox-0.3.385-universal-internal.dmg" sparkle:edSignature="xxRDiOd7EdMiO7XZQGDkNYVOVtFZDQN+vaTRmHnKPqE98avfgziNNBSk04D3MblTCAexwN90K5YAMhF2Hq6HDQ==" length="19813763" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.384</title>
             <pubDate>Sun, 13 Dec 2026 05:42:04 +0700</pubDate>
             <sparkle:version>3384</sparkle:version>
