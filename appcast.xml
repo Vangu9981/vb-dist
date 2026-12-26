@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.386</title>
+            <pubDate>Sat, 26 Dec 2026 20:33:10 +0800</pubDate>
+            <sparkle:version>3386</sparkle:version>
+            <sparkle:shortVersionString>0.3.386</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.386 · 内部测试</h3><ul><li>设置不再弹单独窗口：侧栏「设置」、底栏、⌘ 逗号都在主窗口右边打开，照 macOS「系统设置」排（左边分类，右边分组卡片）。主窗口关着就先打开主窗口。</li><li>空间清理搜索：没走完的盘照样记下，下次只接着走没走到的地方；资源库、隐藏文件夹这些本来不搜的地方的改动不再收，后台不再白忙。</li><li>iCloud 云盘：没打勾时对选中的那一行做；没删掉、没移除下载的逐项写系统给的原因；写明放进废纸篓要清空才腾出空间。</li><li>自动清理搜到时限没搜完时，先删已经搜到的，并写明没搜完；以前整次不删。</li><li>双备份：旧备份没有校验记录时不再把可能改过的旧内容带进新备份；网络盘写入出错算失败；源文件收紧权限，镜像跟着改；核对时有读不出的不算通过，隐藏文件也核对；挪走镜像文件前重新认一次盘；名字像日期但不是本软件备份的文件夹，不按份数挪。</li><li>启动收拾半成品时，只收只有本软件自己东西的文件夹；点停止留下的半成品，下次备份开头就挪进「待删除」。</li><li>空间清理：开机任务还在用的文件，哪一处提到都算在用，不列进可删。</li><li>双备份界面：自动备份暂停时不再写绿色「正常」；整次没跑成不刷新「最近一次备份」时间；记录表「失败」挪到「目标」后面，有失败的行带橙色三角；另一块目标有文件没备上也提醒；空间不够写清要多少、剩多少，没有旧备份时不给「挪最旧一份」按钮；盘插回来自己重算大小；源文件读不了照实说。</li><li>搜索列表列出备份盘「待删除」里会被一起清的旧备份，写真盘名；确认框总数和列表对得上。</li><li>繁体「iCloud雲端硬碟」改成「iCloud 云盘」。</li><li>双备份：自动备份两个目标都没备成时，「最后一次自动备份」标红写明没备成，不再当成没跑过去补跑。</li><li>空间清理搜索：搜到一半的文件夹被换成另一个时，下次整个重搜，不再漏掉新内容。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.386/VBToolbox-0.3.386-universal-internal.dmg" sparkle:edSignature="MC0Pk5TWYFSOrPoF36ulkd46OUNotJNTHybbNdeY10FcfVNstfgiFFQMQ9dGtt15L0YDld8uKJq+ryeqBP01Dw==" length="16404712" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.385</title>
             <pubDate>Mon, 14 Dec 2026 17:52:32 +0800</pubDate>
             <sparkle:version>3385</sparkle:version>
