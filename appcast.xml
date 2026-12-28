@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.398</title>
+            <pubDate>Mon, 28 Dec 2026 21:42:28 +0800</pubDate>
+            <sparkle:version>3398</sparkle:version>
+            <sparkle:shortVersionString>0.3.398</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.398 · 内部测试</h3><ul><li>空间清理：点「搜索」先列出上次搜好的，马上能用；搜完自动找重复和多余的备份。</li><li>局域网共享盘：点「建立连接」真挂上；电脑、硬盘、文件夹改名后自动接回。</li><li>搜索停下或到时限，不再写成搜完了。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.398/VBToolbox-0.3.398-universal-internal.dmg" sparkle:edSignature="2CpP6gz9+eKgQ+3olColJFEBU/hxTgs3USFEtXmhGS6IC3IICB621xJmhDm28357C63PEd6MSTC94OM6p1DnAA==" length="17222948" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.386</title>
             <pubDate>Sat, 26 Dec 2026 20:33:10 +0800</pubDate>
             <sparkle:version>3386</sparkle:version>
