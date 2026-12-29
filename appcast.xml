@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.400</title>
+            <pubDate>Tue, 29 Dec 2026 12:51:05 +0800</pubDate>
+            <sparkle:version>3400</sparkle:version>
+            <sparkle:shortVersionString>0.3.400</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.400 · 内部测试</h3><ul><li>重复和多余备份：像访达一样，每一份都能选中，可以移到废纸篓，也可以彻底删除。</li><li>底部只放启动台和各模块快捷键，按住能拖动换位置；其它按钮搬到顶部。</li><li>共享盘新增「访达固显」：点一下出现在访达左栏「位置」里，再点「固显移除」就去掉。</li><li>修复：共享的盘换成另一块同名的盘，不再直接公开，会停下并说明；双备份「重新选择…」点了没反应；消息、开机时长、升级页被底部那一条盖住；推出共享盘要等的时候写「正在推出…」，不再先写「没挂上」；「打开没挂上的盘」没挂上却写「全部挂上」。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.400/VBToolbox-0.3.400-universal-internal.dmg" sparkle:edSignature="QGAqlOJxs8nFeh3pQlhQHNnNAsqUdi7YL8ggMIpISYG8zOkePit4R/19cho0KLYuaMeBMAr6Wf59PBBOJubFAg==" length="17427855" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.399</title>
             <pubDate>Tue, 29 Dec 2026 04:23:26 +0800</pubDate>
             <sparkle:version>3399</sparkle:version>
