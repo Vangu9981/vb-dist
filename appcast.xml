@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.401</title>
+            <pubDate>Wed, 30 Dec 2026 05:07:44 +0800</pubDate>
+            <sparkle:version>3401</sparkle:version>
+            <sparkle:shortVersionString>0.3.401</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.401 · 内部测试</h3><ul><li>空间清理「一键删除」只删你勾了的地方：本机、每块移动硬盘前面有方框，默认都不勾，没勾的一样都不动。</li><li>确认框写清楚删哪几处、几项、能腾出多少；旧备份要另外勾才删；框弹出以后才放进「待删除」的东西留着。</li><li>「自动清理」只删本机的，不碰移动硬盘，也不删旧备份。</li><li>搜索找到就先列出来，大小后台补。</li><li>修复：删除大小写得比硬盘还大；移动硬盘重新插上后大小还是旧的；底部选中的颜色看不清；「上次搜好」显示不全。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.401/VBToolbox-0.3.401-universal-internal.dmg" sparkle:edSignature="B7yqpmC6J7LUE83YGRNYZ5MGsiVHeoZWFCljWq8la7POkv5HzePSz2G6xoOjZ+ff28fWYySNuQe+4O33tUPlDg==" length="18056442" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.400</title>
             <pubDate>Tue, 29 Dec 2026 12:51:05 +0800</pubDate>
             <sparkle:version>3400</sparkle:version>
