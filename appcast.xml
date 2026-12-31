@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.402</title>
+            <pubDate>Thu, 31 Dec 2026 17:25:27 +0800</pubDate>
+            <sparkle:version>3402</sparkle:version>
+            <sparkle:shortVersionString>0.3.402</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.402 · 内部测试</h3><ul><li>空间清理多一页「全部电脑」：点一次，局域网里开着这个软件的 Mac 一起搜、一起清。要让别的电脑能删这台，先在这台的「允许清理本机」页打开「也允许它删除」。</li><li>实时镜像：镜像里的文件夹换成了指向别处的替身，不再写到那边去。</li><li>「待删除」页彻底删除：删的那一刻文件被别的程序换掉，一律不删。</li><li>共享盘在盘和盘之间移动文件，中途断电、拔盘，两边不会都没了；「连接所选」勾几块连几块；「固显移除」改红字。</li><li>消息加了签名。各台都要升到这一版：没升的电脑转告来的消息不收。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.402/VBToolbox-0.3.402-universal-internal.dmg" sparkle:edSignature="6QFAO95HKdyQQEY95BFC+uNGzs8i+8HpHoZ0IJ6A/Crr+7BSFIU0mxd9cAZQ+ktS6ht3vqG1eirVSQnhZh9rAw==" length="18937944" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.401</title>
             <pubDate>Wed, 30 Dec 2026 05:07:44 +0800</pubDate>
             <sparkle:version>3401</sparkle:version>
