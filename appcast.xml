@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.403</title>
+            <pubDate>Thu, 31 Dec 2026 20:56:20 +0800</pubDate>
+            <sparkle:version>3403</sparkle:version>
+            <sparkle:shortVersionString>0.3.403</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.403 · 内部测试</h3><ul><li>空间清理「搜索」：垃圾分类、每一项、里面的文件夹，每行前面都有勾选框，勾哪个「一键删除」就删哪个，没勾的不动。</li><li>一个文件夹里只勾几样，就只删那几样，文件夹和没勾的都留着。</li><li>双备份、局域网备份：目标文件夹被换成了指着别处的替身，不再写到别处，写明原因等你确认。</li><li>共享盘：别的电脑把文件夹拷到它自己的上一级，不再把上一级里别的东西换掉。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.403/VBToolbox-0.3.403-universal-internal.dmg" sparkle:edSignature="I0CjhrlCIT9fzige0072Xyo//8t7sRgAZpvbFqdFY4uqfwlvB9hKy6Xao2HSy4y1qQJ217bqTLHBc5V9w2UxBg==" length="19166729" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.402</title>
             <pubDate>Thu, 31 Dec 2026 17:25:27 +0800</pubDate>
             <sparkle:version>3402</sparkle:version>
