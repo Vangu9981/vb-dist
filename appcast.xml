@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.404</title>
+            <pubDate>Fri, 01 Jan 2027 10:35:09 +0800</pubDate>
+            <sparkle:version>3404</sparkle:version>
+            <sparkle:shortVersionString>0.3.404</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.404 · 内部测试</h3><ul><li>消息：截图、文件贴进来先放在输入框上面，点「发送」才发出去，放错了点叉拿掉。</li><li>共享盘：把整块盘改成「公开」以前先问一句。</li><li>双备份、局域网备份：「移除」以前先问一句，移除不动任何文件。</li><li>双备份：指到外面、没备的链接写明有几个、叫什么；改了设置，状态点马上变。</li><li>空间清理：几处写得不准的话改准，系统不许删的临时文件夹不再列出来。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.404/VBToolbox-0.3.404-universal-internal.dmg" sparkle:edSignature="UQFGhYtH1q5vT8lAo9wFEiKLzSptAPSJaE6fjC7qz5yHr3jBIltb+xoyzsH94FNraZYkclulFRD3XGF6jjv1Dg==" length="19166176" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.403</title>
             <pubDate>Thu, 31 Dec 2026 20:56:20 +0800</pubDate>
             <sparkle:version>3403</sparkle:version>
