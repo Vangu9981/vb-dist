@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.407</title>
+            <pubDate>Sat, 02 Jan 2027 06:57:35 +0800</pubDate>
+            <sparkle:version>3407</sparkle:version>
+            <sparkle:shortVersionString>0.3.407</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.407 · 内部测试</h3><ul><li>急修：双备份正在备份时，后台程序内存会涨到几个 GB。现在边读边写，不再把整份清单装进内存。</li><li>备份时处理器占用不超过整台电脑的 5%。</li><li>以前的备份不受影响，照样认得、照样能找回。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.407/VBToolbox-0.3.407-universal-internal.dmg" sparkle:edSignature="bzZKkVEjTks6aZkBoEuJG4xt9reFgiJ1CBuSrtKETf92hB14/cOx1QtYmgnBFST/M6yUU0FsDtWyV5uRdnNIAQ==" length="19563079" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.406</title>
             <pubDate>Fri, 01 Jan 2027 20:50:47 +0800</pubDate>
             <sparkle:version>3406</sparkle:version>
