@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.405</title>
+            <pubDate>Fri, 01 Jan 2027 14:30:00 +0800</pubDate>
+            <sparkle:version>3405</sparkle:version>
+            <sparkle:shortVersionString>0.3.405</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.405 · 内部测试</h3><ul><li>空间清理：名字叫「垃圾待转移」的文件夹也能搜出来，跟「待删除」一样一键删除；确认框写出每个文件夹的位置。</li><li>自动清理（要自己打开）：放满一天的垃圾连同本机废纸篓满 10 GB 就马上删，不再问。</li><li>自动清理只删放满一天的：没满一天的、程序正在用的、登记了正在用的都留着，放错了来得及拿回来。</li><li>重复和多余备份：写明重复是按名字、大小找的，内容没比过；彻底删除前哪几项会逐字比、哪几项直接删，分开写。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.405/VBToolbox-0.3.405-universal-internal.dmg" sparkle:edSignature="BHXBXeswbhvDVzoyUj3zQv4cDa58b75G0hSDgwQyLQPdXPTfG0p/a+B6jl5Hikf9NfrPqnp1QLiroNnlJoOSDg==" length="19286281" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.404</title>
             <pubDate>Fri, 01 Jan 2027 10:35:09 +0800</pubDate>
             <sparkle:version>3404</sparkle:version>
