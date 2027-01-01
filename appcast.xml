@@ -6,6 +6,15 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.406</title>
+            <pubDate>Fri, 01 Jan 2027 20:50:47 +0800</pubDate>
+            <sparkle:version>3406</sparkle:version>
+            <sparkle:shortVersionString>0.3.406</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.406 · 内部测试</h3><ul><li>自动清理没打开时会弹窗问要不要打开：每次升级后问一次，一直没升级就隔 7 天再问。</li><li>顶上多了「设置」，一点就到「功能开关」，各模块的开关都在这一页，一步开关。</li><li>空间清理「搜索」「待删除文件夹」两页顶上写明自动清理有没有打开，当场能打开。</li><li>空间清理每一栏打开就有选中，默认选本机。只是选中来看，不替你打勾。</li><li>修好：硬盘正忙时，有些「垃圾待转移」「待删除」文件夹会漏掉不列。升级后第一次搜索会重量一遍，稍慢。</li><li>修好：左边选着别的电脑时，「搜索」「待删除文件夹」列的却是本机。现在会自动换回本机。</li><li>修好：「选择文件夹」里的大小一直停在旧数。没算完的带「…」。</li><li>双备份：设置里的时间写坏时，关掉的每日自动备份不会再自己打开；备份锁打不开时照实说原因。</li></ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.406/VBToolbox-0.3.406-universal-internal.dmg" sparkle:edSignature="VybtzWwOS0LlIUeQmDVKhsawF1lk91bSx6VnjpJWQxb2bC894g6UJ0t3tWy/3cpMvmPOcQ0uJ6G0VdRvNEGGBg==" length="19482178" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.405</title>
             <pubDate>Fri, 01 Jan 2027 14:30:00 +0800</pubDate>
             <sparkle:version>3405</sparkle:version>
