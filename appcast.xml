@@ -6,6 +6,19 @@
         <description>VB工具箱版本更新列表</description>
         <language>zh-cn</language>
         <item>
+            <title>0.3.408</title>
+            <pubDate>Sat, 02 Jan 2027 11:55:42 +0800</pubDate>
+            <sparkle:version>3408</sparkle:version>
+            <sparkle:shortVersionString>0.3.408</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.3.408 · 内部测试</h3><ul><li>「能耗」左边第一行多了「本软件占用」：现在占多少内存、CPU，正常还是超标，一眼看清；实时、今天、7 天、30 天的图，每天一行的日记，留 30 天。</li><li>内存连着两分钟超过 300 MB、或 CPU 连着 5 分钟超过 5%，会弹通知、顶上亮红，写明是哪一块、正在干什么，并自动报给小VB。</li><li>双备份：几个文件夹一起备时，其中一个突然被清空会报警，它以前的备份一份都不挪。</li><li>「传输记录」打开更快、更省内存；导出报错日志时界面不再卡。</li><li>空间清理重数整块盘时不再猛占 CPU（整台 5% 以内），用完的内存当场还给系统。</li>
+<li>「空间清理」搜完接着分析重复文件时，不再多占几百 MB 内存、不抢电脑。</li>
+<li>局域网备份打开「每日自动备份」但没改过时间的，以前其实不会自动备份，现在按晚上 11 点备份。</li>
+<li>电脑换了地址以后，崩溃报告和性能报警照样交得出去。</li>
+</ul>]]></description>
+            <enclosure url="https://cdn.jsdelivr.net/gh/Vangu9981/vb-dist@v0.3.408/VBToolbox-0.3.408-universal-internal.dmg" sparkle:edSignature="vF6JxXjTD97UcVA+OqUqdyp1S/lTgn62l6k7tG1le3T6AAvFD1WrSpd587qxC6FxCu66bFCII0JBtahixbThCQ==" length="19842031" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>0.3.407</title>
             <pubDate>Sat, 02 Jan 2027 06:57:35 +0800</pubDate>
             <sparkle:version>3407</sparkle:version>
